@@ -1,0 +1,15 @@
+
+services:
+  ai-education-assistant:
+
+    build: .
+
+    container_name: ai-education-assistant
+
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    restart: unless-stopped
