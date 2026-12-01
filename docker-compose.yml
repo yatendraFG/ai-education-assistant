@@ -1,13 +1,14 @@
 
 services:
   ai-education-assistant:
-
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
 
     container_name: ai-education-assistant
 
     ports:
-      - "8501:8501"
+      - "8502:8501"
 
     env_file:
       - .env

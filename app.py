@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🎓 AI Education Assistant")
+st.title("🎓 AI Education Assistant New")
 
 st.write("Ask any question about Python, SQL, ML or Data Science.")
 
