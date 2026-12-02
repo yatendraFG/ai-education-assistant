@@ -4,7 +4,7 @@ import streamlit as st
 from router import route_question
 
 st.set_page_config(
-    page_title="AI Education Assistant",
+    page_title="AI Education Assistant New",
     page_icon="🎓",
     layout="wide"
 )
