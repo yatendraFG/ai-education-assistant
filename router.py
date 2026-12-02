@@ -67,6 +67,11 @@ router_chain = router_prompt | llm | StrOutputParser()
 
 def route_question(question):
 
+    if not isinstance(question, str) or not question.strip():
+        raise ValueError("Question cannot be empty")
+
+    # Existing routing logic continues here
+
     # Identify category
     category = router_chain.invoke({
         "question": question
