@@ -1,75 +1,28 @@
-
-# =========================
-# Environment Variables
-# =========================
-.env
-.env.*
-!.env.example
-
-# =========================
-# Python Cache
-# =========================
-__pycache__/
-*.py[cod]
-*$py.class
-
-# =========================
-# Virtual Environment
-# =========================
+# Environments
 venv/
 .venv/
 env/
 
-# =========================
-# IDE Settings
-# =========================
-.vscode/
-.idea/
+# Secrets (API Keys)
+.env
 
-# =========================
-# Jupyter Notebook
-# =========================
-.ipynb_checkpoints/
+# Data & Database (Inko upload nahi karna hai)
+chroma_db/
+documents/*/
+documents/
+chats/
+*.sqlite3
 
-# =========================
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
 # Streamlit
-# =========================
 .streamlit/secrets.toml
 
-# =========================
-# Logs
-# =========================
-*.log
-logs/
-
-# =========================
-# Testing and Coverage
-# =========================
-.pytest_cache/
-.coverage
-htmlcov/
-
-# =========================
-# OS Files
-# =========================
+# OS generated
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# =========================
-# Model and Data Files
-# =========================
-*.pkl
-*.joblib
-*.h5
-*.keras
-*.pt
-*.pth
-*.bin
-
-# =========================
-# Temporary Files
-# =========================
-*.tmp
-*.bak
-*.swp
