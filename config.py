@@ -10,7 +10,7 @@ from langchain_groq import ChatGroq
 
 from pathlib import Path
 
-BASE_DIR       = Path(__file__).resolve().parent
+BASE_DIR = Path(os.getenv("RENDER_DISK_PATH", Path(__file__).resolve().parent))
 DOCUMENTS_DIR  = BASE_DIR / "documents"
 CHROMA_DIR     = BASE_DIR / "chroma_db"
 COLLECTION_NAME = "education_tutor"
